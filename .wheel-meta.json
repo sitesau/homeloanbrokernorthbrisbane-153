@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1066,
+  "structure": "umbrella",
+  "slug": "homeloanbrokernorthbrisbane-153",
+  "project": "mortgage-broker-north-brisbane-documents-needed-80375390d24b87d",
+  "parent_t1_ref": "homeloanbrokernorthbrisbane-010",
+  "node_role": "buffer",
+  "money_target": "homeloanbrokernorthbrisbane.com.au",
+  "primary_kw": "mortgage broker north brisbane documents needed",
+  "intended_url": "https://aumedia.neocities.org/mortgage-broker-north-brisbane-documents-needed-80375390d24b87d/",
+  "tier": "T2",
+  "writeback_nonce": "facf95cbadff6907",
+  "links": [
+    {
+      "target_url": "https://sites-e470-1.web.app/mortgage-broker-north-brisbane-010/",
+      "anchor": "this mortgage broker north brisbane guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
